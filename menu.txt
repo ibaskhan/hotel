@@ -1,2 +1,3 @@
-idli-10
-dosai 40
+idli-20
+dosai-50
+pongal-40 
